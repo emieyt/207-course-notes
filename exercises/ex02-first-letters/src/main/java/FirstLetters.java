@@ -8,24 +8,28 @@
  */
 public class FirstLetters {
 
-    public static void main(String[] args) {
-        String phrase = "Idol Long Oolong Vertical Europe University Toyota";
-        // Should print ILOVEUT once firstLetters is implemented.
-        System.out.println("First letters of \"" + phrase + "\": " + firstLetters(phrase));
-    }
+  public static void main(String[] args) {
+    String phrase = "Idol Long Oolong Vertical Europe University Toyota";
+    // Should print ILOVEUT once firstLetters is implemented.
+    System.out.println("First letters of \"" + phrase + "\": " + firstLetters(phrase));
+  }
 
-    /**
-     * Given a string of words separated by single spaces, returns a new string
-     * made of the first character of each word, in order. You may assume the
-     * input contains at least one word.
-     *
-     * Example: {@code firstLetters("Good Morning")} returns {@code "GM"}.
-     *
-     * @param words a non-empty string of words separated by single spaces
-     * @return the first character of each word, concatenated
-     */
-    public static String firstLetters(String words) {
-        // TODO: complete
-        return "";
+  /**
+   * Given a string of words separated by single spaces, returns a new string
+   * made of the first character of each word, in order. You may assume the
+   * input contains at least one word.
+   *
+   * Example: {@code firstLetters("Good Morning")} returns {@code "GM"}.
+   *
+   * @param words a non-empty string of words separated by single spaces
+   * @return the first character of each word, concatenated
+   */
+  public static String firstLetters(String words) {
+    String[] sentence = words.split(" ");
+    String sum = "";
+    for (int i = 0; i < sentence.length; i++) {
+      sum += sentence[i].charAt(0);
     }
+    return sum;
+  }
 }

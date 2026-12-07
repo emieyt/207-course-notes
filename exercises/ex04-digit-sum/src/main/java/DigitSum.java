@@ -8,20 +8,28 @@
  */
 public class DigitSum {
 
-    public static void main(String[] args) {
-        // Should print 15 (1 + 2 + 3 + 4 + 5) once digitSum is implemented.
-        System.out.println("digitSum(12345) = " + digitSum(12345));
-    }
+  public static void main(String[] args) {
+    // Should print 15 (1 + 2 + 3 + 4 + 5) once digitSum is implemented.
+    System.out.println("digitSum(12345) = " + digitSum(12345));
+  }
 
-    /**
-     * Returns the sum of the decimal digits of {@code n}. Negative numbers are
-     * treated by their absolute value, so {@code digitSum(-123) == 6}.
-     *
-     * @param n any int
-     * @return the sum of its decimal digits
-     */
-    public static int digitSum(int n) {
-        // TODO: complete
-        return 0;
+  /**
+   * Returns the sum of the decimal digits of {@code n}. Negative numbers are
+   * treated by their absolute value, so {@code digitSum(-123) == 6}.
+   *
+   * @param n any int
+   * @return the sum of its decimal digits
+   */
+  public static int digitSum(int n) {
+    // TODO: complete
+    int a = Math.abs(n);
+    int b = 0;
+    while (a > 0) {
+      // takes last digit
+      b += a % 10;
+      // removes last digit
+      a /= 10;
     }
+    return b;
+  }
 }
