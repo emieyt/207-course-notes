@@ -57,8 +57,6 @@ public class Point {
    */
   @Override
   public boolean equals(Object o) {
-    // TODO: check that o is a Point (use `instanceof`), cast it, and compare
-    //       the x and y fields.
     if (o instanceof Point) {
       Point moo = (Point) o;
       int x = moo.getX();
@@ -79,7 +77,6 @@ public class Point {
    */
   @Override
   public int hashCode() {
-    // TODO: Objects.hash(x, y) is an easy way to combine the fields.
     return Objects.hash(x, y);
   }
 }
